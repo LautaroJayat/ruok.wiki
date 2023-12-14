@@ -1,3 +1,12 @@
+![Testing](https://github.com/back-end-labs/ruok/actions/workflows/test.yaml/badge.svg?event=push&branch=main)
+[![Go Report Card](https://goreportcard.com/badge/github.com/back-end-labs/ruok)](https://goreportcard.com/report/github.com/helm/helm)
+![Version](https://img.shields.io/badge/version-unstable-blue)
+[![License](https://img.shields.io/github/license/back-end-labs/ruok)](/LICENSE)
+
+<div align="center">
+    <img src="https://raw.githubusercontent.com/back-end-labs/ruok/main/assets/horizontal_logo.png" alt="RUOK Logo" />
+</div>
+
 RUOK Scheduler is an open-source tool designed for hassle-free service monitoring. Keep a close eye on your infrastructure effortlessly with our intuitive scheduler.
 
 ## Purpose
