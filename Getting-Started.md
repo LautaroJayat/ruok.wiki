@@ -1,6 +1,6 @@
-## 2. Getting Started
+## Getting Started
 
-### 2.1 Building from Source
+### Building from Source
 
 To build RUOK Scheduler from source, use the following command:
 
@@ -35,7 +35,7 @@ As the cli is implemented using [cobra](https://github.com/spf13/cobra) you can 
 # Use "ruok [command] --help" for more information about a command.
 ```
 
-### 2.1 Preparing the Database
+## Preparing the Database
 
 Before running the scheduler you will need to setup a database. This database will store information about the jobs (which endpoints to monitor, what to do in case of failure...) and also a registry of the execution results.
 
@@ -70,7 +70,7 @@ export DB_NAME=your_db      # Database name (default: db1)
 ./ruok setupdb
 ```
 
-### 2.3 Starting RUOK Scheduler
+## Starting RUOK Scheduler
 
 Again, make sure you are using a user with correct privileges for this db client.
 
